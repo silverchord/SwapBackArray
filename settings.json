@@ -1,0 +1,5 @@
+{
+  "jsonParser": "systemtext", //systemtext OR newtonsoft,
+  "useAttributes": true,
+  "singleFile": true
+}
